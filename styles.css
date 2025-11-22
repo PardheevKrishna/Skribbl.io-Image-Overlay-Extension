@@ -1,0 +1,108 @@
+/* Control Panel Container */
+#skribbl-overlay-controls {
+    position: fixed;
+    top: 10px;
+    right: 10px;
+    background: rgba(0, 0, 0, 0.8);
+    color: white;
+    padding: 15px;
+    border-radius: 8px;
+    z-index: 9999;
+    font-family: sans-serif;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 250px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+#skribbl-overlay-controls h3 {
+    margin: 0 0 5px 0;
+    font-size: 16px;
+    text-align: center;
+}
+
+/* Input Fields */
+#skribbl-overlay-url {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #444;
+    border-radius: 4px;
+    background: #222;
+    color: white;
+    box-sizing: border-box;
+}
+
+/* Slider Container */
+.slider-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+#skribbl-overlay-opacity {
+    flex-grow: 1;
+    cursor: pointer;
+    max-width: 100px;
+    /* Limit width */
+}
+
+/* Buttons */
+#skribbl-overlay-toggle {
+    padding: 8px;
+    background: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#skribbl-overlay-toggle:hover {
+    background: #45a049;
+}
+
+#skribbl-overlay-move {
+    padding: 8px;
+    background: #2196F3;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#skribbl-overlay-move.active {
+    background: #0b7dda;
+    border: 2px solid #fff;
+}
+
+/* The Overlay Image */
+#skribbl-overlay-image {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    max-width: 800px;
+    max-height: 600px;
+    pointer-events: none;
+    /* Default: clicks pass through */
+    z-index: 10;
+    opacity: 0.3;
+    /* Lower default opacity */
+    display: none;
+    cursor: grab;
+}
+
+#skribbl-overlay-image.draggable {
+    pointer-events: auto;
+    /* Enable clicks for dragging */
+    border: 2px dashed #2196F3;
+    /* Visual cue */
+    cursor: move;
+}
+
+/* Ensure it sits on top of the game container */
+#game {
+    position: relative;
+}

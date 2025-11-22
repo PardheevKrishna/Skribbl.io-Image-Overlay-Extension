@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Skribbl.io Image Overlay",
+  "version": "1.0",
+  "description": "Overlay a translucent image on Skribbl.io for tracing.",
+  "permissions": [
+    "activeTab",
+    "storage"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["https://skribbl.io/*"],
+      "js": ["content.js"],
+      "css": ["styles.css"]
+    }
+  ]
+}
